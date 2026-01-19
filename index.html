@@ -1,0 +1,237 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Fachri Ganteng</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'navy-dark': '#0C2B4E',
+                        'navy-mid': '#1A3D64',
+                        'navy-light': '#1D546C',
+                        'cream': '#F4F4F4'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+        .hover-scale {
+            transition: transform 0.3s ease;
+        }
+        .hover-scale:hover {
+            transform: translateY(-8px);
+        }
+    </style>
+</head>
+<body class="bg-navy-dark text-cream">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-navy-dark/90 backdrop-blur-sm z-50 border-b border-navy-light/30">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-cream">{"<Dev/>"}</div>
+            <div class="flex gap-8">
+                <a href="#about" class="hover:text-navy-light transition">About</a>
+                <a href="#projects" class="hover:text-navy-light transition">Projects</a>
+                <a href="#skills" class="hover:text-navy-light transition">Skills</a>
+                <a href="#contact" class="hover:text-navy-light transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center px-6 pt-20">
+        <div class="max-w-4xl mx-auto text-center fade-in-up">
+            <!-- Profile Photo -->
+            <div class="mb-8 flex justify-center">
+                <div class="relative">
+                    <div class="w-40 h-40 rounded-full bg-gradient-to-br from-navy-light to-navy-mid p-1">
+                        <div class="w-full h-full rounded-full bg-navy-dark flex items-center justify-center text-6xl overflow-hidden">
+                            <img src="photo/pp.jpeg" alt="Profile" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="absolute -bottom-2 -right-2 w-12 h-12 bg-navy-light rounded-full flex items-center justify-center text-2xl border-4 border-navy-dark">
+                        💻
+                    </div>
+                </div>
+            </div>
+            
+            <div class="inline-block mb-4 px-4 py-2 bg-navy-mid rounded-full text-sm">
+                👋 Welcome to my portfolio
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold mb-4">
+                Muhammad Fachri Ramadhan
+            </h1>
+            <h2 class="text-3xl md:text-4xl font-semibold mb-6 bg-gradient-to-r from-navy-light to-cream bg-clip-text text-transparent">
+                Software Engineer
+            </h2>
+            <p class="text-xl md:text-2xl text-cream/80 mb-8">
+                Building elegant solutions to complex problems
+            </p>
+            <div class="flex gap-4 justify-center">
+                <a href="#projects" class="px-8 py-3 bg-navy-light hover:bg-navy-mid rounded-lg font-semibold transition">
+                    View Projects
+                </a>
+                <a href="#contact" class="px-8 py-3 border-2 border-navy-light hover:bg-navy-light rounded-lg font-semibold transition">
+                    Get in Touch
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6 bg-navy-mid/30">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold mb-8 text-center">About Me</h2>
+            <div class="bg-navy-mid p-8 rounded-2xl">
+                <p class="text-lg text-cream/90 leading-relaxed mb-4">
+                    Nama saya Muhammad Fachri Ramadhan, Saya lahir pada tanggal 16 september 2009 di lumajang 
+                    saya dulu saat smp mengikuti ekstrakurikuler pramuka , dan saya saat 
+                    sekolah di SMK Telkom Malang mengikuti paskibra karena ingin mencari pengalaman baru
+                <p class="text-lg text-cream/90 leading-relaxed">
+                    Pada saat smp saya mempunyai banyak prestasi di pramuka yaitu juara umum 1 2x, juara umum 2,
+                    juara 1 yel, juara 2 sms , dan juara 1 tari tradisional, 
+                    Saat Mengikuti paskibra saya mendapatkan prestasi juara mula 3 dan juara mula 2 
+                    Saya belum puas dengan hasil itu dan saya akan latihan terus dengan tim saya 
+                    untuk perlombaan berikutnya
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-center">Prestasi </h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Project 1 -->
+                <div class="bg-navy-mid p-6 rounded-xl hover-scale cursor-pointer">
+                    <div class="w-full h-40 bg-navy-light rounded-lg mb-4 flex items-center justify-center text-6xl">
+                        <img src="img/WhatsApp Image 2026-01-19 at 11.34.10.jpeg" alt="Profile" class="w-full h-full object-cover">
+                        
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Basika 2024</h3>
+                    <p class="text-cream/70 mb-4">Juara umum 1, Juara 2 yel, Juara 2 sms
+                        ,Juara 1 pionering Putra
+                    </p>
+                    <div class="flex gap-2 flex-wrap">
+                        <span class="px-3 py-1 bg-navy-light rounded-full text-sm">React</span>
+                        <span class="px-3 py-1 bg-navy-light rounded-full text-sm">Node.js</span>
+                        <span class="px-3 py-1 bg-navy-light rounded-full text-sm">MongoDB</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-navy-mid p-6 rounded-xl hover-scale cursor-pointer">
+                    <div class="w-full h-40 bg-navy-light rounded-lg mb-4 flex items-center justify-center text-6xl">
+                         <img src="photo/WhatsApp Image 2026-01-19 at 11.44.05.jpeg" alt="Profile" class="w-full h-full object-cover">
+
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Bakorwil 3</h3>
+                    <p class="text-cream/70 mb-4">Juara Mula 3</p>
+                    <div class="flex gap-2 flex-wrap">
+                        <span class="px-3 py-1 bg-navy-light rounded-full text-sm">React Native</span>
+                        <span class="px-3 py-1 bg-navy-light rounded-full text-sm">Firebase</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-navy-mid p-6 rounded-xl hover-scale cursor-pointer">
+                    <div class="w-full h-40 bg-navy-light rounded-lg mb-4 flex items-center justify-center text-6xl">
+                        <img src="img/WhatsApp Image 2026-01-19 at 11.34.11.jpeg" alt="Profile" class="w-full h-full object-cover">
+
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Gascac 2024</h3>
+                    <p class="text-cream/70 mb-4">Juara umum 1 , Juara 1 tari , Juara harapan 3, Juara 1 congklak ,
+                        juara 1 pionering kecil Putra
+                    </p>
+                    <div class="flex gap-2 flex-wrap">
+                        <span class="px-3 py-1 bg-navy-light rounded-full text-sm">Python</span>
+                        <span class="px-3 py-1 bg-navy-light rounded-full text-sm">TensorFlow</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-6 bg-navy-mid/30">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-center">Prestasi Di SMK Dan SMP</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-navy-mid p-6 rounded-xl">
+                    <h3 class="text-2xl font-bold mb-4">PRESTASI SMP</h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-4 py-2 bg-navy-light rounded-lg">Medali emas PPKN</span>
+                        <span class="px-4 py-2 bg-navy-light rounded-lg">Juara 2 SMS Pramuka</span>
+                        <span class="px-4 py-2 bg-navy-light rounded-lg">Juara 1 Tari Pramuka</span>
+                        <span class="px-4 py-2 bg-navy-light rounded-lg">Juara 2 Yel yel Pramuka</span>
+                    </div>
+                </div>
+                <div class="bg-navy-mid p-6 rounded-xl">
+                    <h3 class="text-2xl font-bold mb-4">PRESTASI SMK</h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-4 py-2 bg-navy-light rounded-lg">Juara Mula 3 Paskibra</span>
+                        <span class="px-4 py-2 bg-navy-light rounded-lg">Juara Mula 2 Paskibra</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-6">
+        <div class="max-w-2xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-6">IMPIAN SAYA </h2>
+            <p class="text-xl text-cream/80 mb-8">
+                Saya mempunyai impian:
+            </p>
+            <div class="flex gap-4 justify-center flex-wrap">
+                <a href="mailto:hello@example.com" class="px-8 py-3 bg-navy-light hover:bg-navy-mid rounded-lg font-semibold transition">
+                     Membahagiakan Orang Tua
+                </a>
+                <a href="#" class="px-8 py-3 bg-navy-light hover:bg-navy-mid rounded-lg font-semibold transition">
+                     Menjadi Abdi Negara
+                </a>
+                <a href="#" class="px-8 py-3 bg-navy-light hover:bg-navy-mid rounded-lg font-semibold transition">
+                     Punya kerjaan yang enak setelah lulus
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 px-6 border-t border-navy-light/30 text-center text-cream/60">
+        <p>&copy; 2025 Muhammad Fachri Ramadhan. Built with passion and Tailwind CSS.</p>
+    </footer>
+
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
